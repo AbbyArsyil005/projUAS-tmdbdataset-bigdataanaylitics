@@ -25,7 +25,7 @@ Tutorial :
 1. Jalankan notebook BigData_Arsyil.ipynb untuk mengunduh/memuat dataset mentah TMDB dan mengunggahnya ke tabel staging di Google BigQuery (tmdb_dataset.raw_movies).
 2. Jalankan sql/05_1_data_profiling.sql di BigQuery Studio untuk mengaudit anomali data (nilai kosong, genre Unknown, dan bias tanggal 1 Januari).
 3. Jalankan sql/05_2_data_cleaning.sql untuk membentuk tabel bersih (tmdb_dataset.clean_movies), lalu verifikasi hasilnya dengan sql/05_3_cleaning_validation.sql.
-4. Jalankan sql/06_1_create_analytic_table.sql untuk membangun tabel analitik terpartisi (RANGE_BUCKET release_year) dan terkluster (tmdb_dataset.analytic_movies).
+4. Jalankan sql/06_1_create_analytic_table.sql untuk membangun tabel analitik terpartisi dan terkluster (tmdb_dataset.analytic_movies).
 5. Jalankan seluruh kueri pada sql/07_eda_and_kpi_analysis.sql (A1–A8) untuk menghasilkan metrik KPI Q1–Q3 dan evaluasi performa kueri.
 6. Hubungkan tabel tmdb_dataset.analytic_movies ke Looker Studio melalui tautan dashboard yang tercantum di README.md untuk melihat visualisasi V1–V6.
 
